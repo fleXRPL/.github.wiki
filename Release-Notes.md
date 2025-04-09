@@ -11,6 +11,7 @@ Track updates across fleXRPL's Datadog deployment tools and Python libraries.
 
 [![PyPI User](https://img.shields.io/pypi/v/githubauthlib)](https://pypi.org/user/garotm/)
 [![GitHub Releases](https://img.shields.io/badge/Deployments-Active-success)](https://github.com/fleXRPL/githubauthlib/deployments)
+[![Downloads](https://pepy.tech/badge/githubauthlib)](https://pepy.tech/project/githubauthlib)
 
 ## Current Versions
 | Project | Version | Status | Release Date |
@@ -24,19 +25,35 @@ Track updates across fleXRPL's Datadog deployment tools and Python libraries.
 
 ### Healthcheck Deployer
 [![PyPI Version](https://img.shields.io/pypi/v/datadog-healthcheck-deployer)](https://pypi.org/project/datadog-healthcheck-deployer/)
-[![Deployments](https://img.shields.io/badge/Deployments-Active-success)](https://github.com/fleXRPL/datadog-healthcheck-deployer/deployments)
+[![Deployments](https://img.shields.io/badge/Deployments-Experimental-orange)](https://github.com/fleXRPL/datadog-healthcheck-deployer/deployments)
+[![Downloads](https://pepy.tech/badge/datadog-healthcheck-deployer)](https://pepy.tech/project/datadog-healthcheck-deployer)
 
-**Latest Changes (1.2.0):**
+**Beta Release (0.1.0):**
 - Added multi-region deployment support
 - Fixed template validation edge cases
 - Improved error handling for DNS checks
 
+---
+
 ### Monitor Deployer
 [![PyPI Version](https://img.shields.io/pypi/v/datadog-monitor-deployer)](https://pypi.org/project/datadog-monitor-deployer/)
 [![Deployments](https://img.shields.io/badge/Deployments-Experimental-orange)](https://github.com/fleXRPL/datadog-monitor-deployer/deployments)
+[![Downloads](https://pepy.tech/badge/datadog-monitor-deployer)](https://pepy.tech/project/datadog-monitor-deployer)
 
-**Beta Release (0.9.4):**
+**Beta Release (0.1.0):**
 - Initial threshold-based monitor support
+- Basic Slack/Teams alert integration
+- Template version migration helper
+
+---
+
+### Dashboard Deployer
+[![PyPI Version](https://img.shields.io/pypi/v/datadog-dashboard-deployer)](https://pypi.org/project/datadog-dashboard-deployer/)
+[![Deployments](https://img.shields.io/badge/Deployments-Experimental-orange)](https://github.com/fleXRPL/datadog-dashboard-deployer/deployments)
+[![Downloads](https://pepy.tech/badge/datadog-dashboard-deployer)](https://pepy.tech/project/datadog-dashboard-deployer)
+
+**Beta Release (0.1.0):**
+- Initial Dashboard creation and deployment
 - Basic Slack/Teams alert integration
 - Template version migration helper
 
@@ -45,6 +62,7 @@ Track updates across fleXRPL's Datadog deployment tools and Python libraries.
 ### GitHubAuthLib
 [![PyPI Version](https://img.shields.io/pypi/v/githubauthlib)](https://pypi.org/project/githubauthlib/)
 [![Deployments](https://img.shields.io/badge/Deployments-Production-brightgreen)](https://github.com/fleXRPL/githubauthlib/deployments)
+[![Downloads](https://pepy.tech/badge/githubauthlib)](https://pepy.tech/project/githubauthlib)
 
 **Version 2.1.0 Highlights:**
 ```python
